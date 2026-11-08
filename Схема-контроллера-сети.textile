@@ -27,3 +27,4 @@ ESP32-C6-WROOM-1-N8.
    Ниже приведена ссылка для скачивания схемы контроллера:
 https://github.com/user-attachments/files/24420769/Schematic_CONTROL_CAN1_2026-01-04.pdf
 
+<img width="1670" height="1190" alt="Schematic_CONTROL_CAN1_2026-11-08" src="https://github.com/user-attachments/assets/f9bbc497-b959-4015-bc80-1ab355b6d8bd" />
